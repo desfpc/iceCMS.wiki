@@ -2,4 +2,4 @@
 
 
 * English language
-* Русский язык
+* [Русская-Wiki](https://github.com/desfpc/iceCMS/wiki/Русская-Wiki)
